@@ -1,6 +1,6 @@
 Welcome to the bymol_qt4 wiki!
 
-build instruction:
+build instructions:
 (1) qmake bymol.pro
 (2) qmake
 (3) make
